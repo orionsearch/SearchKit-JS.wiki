@@ -6,6 +6,9 @@ class OSRecord {
     // Getters
     get keys() {}
     get values() {}
+    // Internal functions
+    main(key) {}
+    secondary(key) {}
 }
 ```
 
