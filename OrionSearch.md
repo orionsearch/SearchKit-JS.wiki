@@ -46,3 +46,4 @@ const type = os.OSSearchType.normal // Will perform normal search
 os.perform(query, type, record => {
    // Will call this function for every records
 })
+```
