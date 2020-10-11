@@ -19,7 +19,7 @@ class OSDatabase {
 const db1 = new OSDatabase()
 db1.configure("title", "content")
 
-const db2 = new OSDatabase(db1.keywordsCache) // same as db1
+const db2 = new OSDatabase(db1.keywordsCache) // same as db1. Use this when using the frontend package so that your visitors don't have to recompute the keywords cache every single time.
 ```
 
 > **⚠️ Note about database structure:**  
